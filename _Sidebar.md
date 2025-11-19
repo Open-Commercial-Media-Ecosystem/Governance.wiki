@@ -5,3 +5,4 @@
 ## 🧠 [Design Decisions](Design-Decisions)
 ## 📖 [Guides](Guides)
 ## 🗺️ [Roadmap](Roadmap)
+## ? [FAQ](faq)
