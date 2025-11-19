@@ -6,4 +6,4 @@ Welcome to the Governance_Framework wiki!
 
 **📓 [Meeting Notes](Meeting-Notes)** - Logs of IAC and Board Meetings
 
-**🗺️ [Roadmap](Progress)** - Current status and governance roadmap
+**🗺️ [Roadmap](Roadmap)** - Current status and governance roadmap
