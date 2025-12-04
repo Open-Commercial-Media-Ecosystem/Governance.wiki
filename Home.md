@@ -14,4 +14,4 @@
 
 # Top Documents
 
-**🏛️ [When and What to Govern](OCME-When-and-what-to-Govern) - Understanding the document hierarchy and governance control.
+**🏛️ [When and What to Govern](OCME-When-and-what-to-Govern)** - Understanding the document hierarchy and governance control.
