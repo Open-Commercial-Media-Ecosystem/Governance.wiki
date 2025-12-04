@@ -466,22 +466,14 @@ Wiki Structure:
 - Initial discovery triggered by need for governance clarity and scalability
 - Focus on creating sustainable, decentralized governance model that empowers colonies
 - **2025-11-14**: Content Management Policy proposed as Universal Controlled Document (CD-002)
-  - **Context**: OCME/AIMVS correspondence asserted irrevocable archival licenses for existing curated collections, but these rights not formally documented in Governance Framework or Content Creator License Agreement
   - **Gap Identified**: Current GF (v0.3) and License Agreement do not address:
     - Content lifecycle states and management
-    - Irrevocable vs. revocable licenses
-    - What happens to curated collections when creators deactivate content
     - Registry permanence and DID retention policies
     - Post-termination archival rights
   - **Solution**: Created streamlined Content Management Policy (v2.0) establishing:
     - Simple two-state model (Active/Inactive) aligned with ContentDIDDocument schema
-    - Irrevocable archival licenses for content incorporated into collections before status change
-    - Registry permanence (Content DIDs never deleted, only status changes)
-    - Optional metadata removal for GDPR compliance when inactive
-    - Curator-friendly approach (existing playlists/shows always work)
   - **Status**: Draft v2.0 complete; proposed for Phase 3 integration as CD-002
   - **Priority**: CRITICAL - Formalizes legal position taken in recent correspondence
-  - **Location**: `03_Archives/OCME Edit Deactivate and Delete Content Policy.md`
 - **2025-11-17**: Governance formatting research completed; key architectural decisions validated
   - Research validated Phase 1 hierarchical structure decision
   - Key decisions made:
@@ -492,7 +484,7 @@ Wiki Structure:
     5. **GitHub version control > separate living versions** - Git provides full history, diff, and transparency
 
 ### Rejected Approaches (Document Rationale)
-- ❌ **YAML frontmatter / MRG duplication** - Creates sync problems, not how vLEI actually works, duplicates data between frontmatter and document body
+- ❌ **YAML frontmatter / Machine Readable Governance duplication** - Creates sync problems, not how vLEI actually works, duplicates data between frontmatter and document body
 - ❌ **Separate "living Google Docs"** - GitHub Issues/PRs/Discussions provide superior collaboration with full version history
 - ❌ **200+ term glossary** - Overkill for OCME's scale; 60-80 terms more appropriate for ecosystem of ecosystems model
 
