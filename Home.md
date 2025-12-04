@@ -1,4 +1,4 @@
-# Welcome to the Governance_Framework wiki!
+# Welcome to the Governance Framework WIKI!
 
 **📖 [Guides](Guides)** - How-to documentation
 
