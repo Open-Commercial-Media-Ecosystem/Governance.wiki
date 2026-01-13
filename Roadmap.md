@@ -22,6 +22,10 @@ A comprehensive review and restructuring of OCME's governance framework to ensur
 - **Governed Documents** (Charter → Colony Extensions): Define POLICY - *what* can happen, *who* decides, *what* member rights exist
 - **Operational Documents** (SOPs, workflows): Define PROCEDURE - *how* to execute already-governed policies using current tools/systems
 
+**Documents**
+- [[OCME_Governance_Framework_v1.0_DRAFT]]
+- 
+
 ### Document Structure Decision
 
 **Decision**: Hierarchical document structure using ToIP Extensions mechanism
@@ -165,7 +169,7 @@ in Section 12 of its extension document.
 #### Completed Work
 - [x] Document structure model decision (hierarchical with Colony Extensions)
 - [x] ToIP Governance Metamodel alignment and mapping
-- [x] Governance vs operational control boundaries defined (see [OCME - When and What to Govern](OCME-When-and-what-to-Govern))
+- [x] Governance vs operational control boundaries defined (see [[OCME - When and What to Govern]])
 - [x] Change management authority framework designed
 - [x] Section 12 structure (Universal Controlled Docs + Colony Extensions registry)
 
@@ -176,14 +180,15 @@ in Section 12 of its extension document.
 - **Colony autonomy** through independent Colony IACs managing colony-specific controlled documents
 
 ### Phase 2: Content Definition
-**Status**: In Progress 🔄
-**Started**: 2025-11-28
+**Status**: Complete ✅
+**Started**: [[2025-11-28]]
+**Completed**: [[2025-01-03]]
 
 #### Objectives
 Define what content belongs in each governance layer and who controls it.
 
 #### Working Document
-**OCME Governance Framework v1.0 DRAFT**:
+**OCME Governance Framework v1.0 DRAFT**: [[OCME_Governance_Framework_v1.0_DRAFT]]
 - Complete ToIP 13-section skeleton created
 - All Universal Controlled Documents mapped in Section 13.1
 - All 3 Colony Extensions registered in Section 13.2
@@ -191,32 +196,34 @@ Define what content belongs in each governance layer and who controls it.
 
 #### Tasks
 - [x] Create OCME Primary Document skeleton following ToIP 13-section structure (2025-11-28)
-- [ ] Define universal principles for OCME Primary Document Sections 1-11
+- [x] Define universal principles for OCME Primary Document Sections 1-11 ✅ 2026-01-03
   - What governance must apply to ALL colonies?
   - What values/principles are non-negotiable?
   - What organizational structures are universal?
-- [ ] Define delegation boundaries
+- [x] Define delegation boundaries ✅ 2026-01-03
   - What can colonies customize?
   - What requires OCME IAC approval vs Colony IAC autonomy?
-- [ ] Create decision authority matrix
+- [x] Create decision authority matrix
   - Map decisions to governing bodies (Board, OCME IAC, Colony IACs, ED, Working Groups)
   - Define escalation paths and dispute resolution
-- [ ] Draft colony acceptance criteria and onboarding process
+- [x] Draft colony acceptance criteria and onboarding process ✅ 2026-01-03
   - Technical requirements (platform, trust registry integration)
   - Governance requirements (IAC formation, alignment with OCME principles)
   - Resource requirements (management commitment, community building capacity)
-- [ ] Audit existing vault documents
+- [x] Audit existing vault documents ✅ 2025-12-17
   - Identify which documents become Universal Controlled Documents
   - Identify which documents become Colony Controlled Documents
   - Identify which documents are operational (ED authority)
   - Identify gaps in current documentation
-- [ ] Define document type prefix system (e.g., GOV-, TECH-, CD-MV-) if using
-- [ ] Plan glossary expansion from current ~27 terms to ~60-80 terms
+- [x] Define document type prefix system (e.g., GOV-, TECH-, CD-MV-) if using ✅ 2025-12-17
+	- *CD for controlled document* 
+- [x] Plan glossary expansion from current ~27 terms to ~60-80 terms ✅ 2025-12-17
   - Add colony governance terms (Orbital Colony, Colony IAC, Colony Extension, Master GF)
   - Add content management terms (Active/Inactive status, Archival License, Content DID)
   - Add revenue/business terms (Revenue Split, Treasury Allocation, Showrunner, Engagement Metrics)
   - Add cross-colony terms (Interoperability Standards, Universal Controlled Documents)
-- [ ] Define review & amendment procedures for future CD-GOV-001
+  - *I will just update the glossary as I build out the other documents*
+- [x] Define review & amendment procedures for future CD-GOV-001 ✅ 2026-01-03
 
 #### Key Deliverables
 - Decision Authority Matrix
@@ -225,7 +232,8 @@ Define what content belongs in each governance layer and who controls it.
 - Vault Document Migration Plan
 
 ### Phase 3: Document Creation & Templates
-**Status**: Not Started
+**Status**: In Progress 🔄
+**Started**: [[2025-01-03]]
 
 #### Objectives
 Create the actual governance documents and templates based on Phase 2 definitions.
@@ -272,9 +280,9 @@ Create the actual governance documents and templates based on Phase 2 definition
 
 **Controlled Documents**:
 - [ ] Convert existing policies to Universal Controlled Documents
-  - Payment Terms and Schedules
-  - Trust Registry Technical Specification
-  - **Content Management Policy** (CD-002) - **NEW**
+- Payment Terms and Schedules
+- Trust Registry Technical Specification
+-  **Content Management Policy** (CD-002) - **NEW**
     - Defines content lifecycle (Active/Inactive states)
     - Establishes irrevocable archival licenses for existing curated collections
     - Registry permanence and DID retention requirements
@@ -282,9 +290,11 @@ Create the actual governance documents and templates based on Phase 2 definition
     - Streamlined model: Active/Inactive toggle + optional privacy action
     - **Critical**: Formalizes rights asserted in recent OCME/AIMVS correspondence
     - **Status**: Draft v2.0 complete (2025-11-14)
-  - Data Protection and Privacy Policy
-  - Dispute Resolution Framework
-  - Universal Legal Agreements Templates
+    - **Location**: [[OCME Content Management Policy]]
+- [[OCME Member Profile Management Policy]]
+- Data Protection and Privacy Policy
+- Dispute Resolution Framework
+- Universal Legal Agreements Templates
 - [ ] Create colony-specific controlled documents
   - Content definitions per colony
   - Quality standards per colony
@@ -298,7 +308,7 @@ Create the actual governance documents and templates based on Phase 2 definition
 - [ ] Expand Appendix A glossary with colony-specific terms
 - [ ] Create CD-GOV-001: Governance Framework Review and Amendment Procedures
   - Annual review cycle schedule and responsibilities
-  - Amendment proposal process (build on OCME GF Update SOP)
+  - Amendment proposal process (build on [[OCME GF Update SOP]])
   - Voting requirements (simple majority vs supermajority, quorum rules)
   - Emergency amendment procedures
   - Public comment period duration and process
@@ -363,7 +373,7 @@ Wiki Structure:
 - Meeting notes in Wiki link to PRs that implemented decisions
 
 #### GitHub Repository Updates
-- [x] Update repository structure for new architecture
+- [ ] Update repository structure for new architecture
   - Root: OCME Primary Document
   - controlled_documents/: Universal controlled docs
   - colonies/: Colony Extensions
@@ -376,7 +386,7 @@ Wiki Structure:
   - Payment policies
   - IAC structure updates
 - [ ] Resolve Board vs. Governing Authority discrepancy
-  - Update to reflect current board (Alan, Tommy, Darrell)
+  - Update to reflect current board (Alan, Tommy, Darrell, possibly Elliott)
 - [ ] Add colony governance model documentation
 - [ ] Update Appendix F (IAC) with finalized membership criteria, voting rules
 - [ ] Version bump to 1.0 for December 2025 release
@@ -384,7 +394,7 @@ Wiki Structure:
 **RFC 2119 Compliance**:
 - [ ] Add RFC 2119 keywords (MUST/SHOULD/MAY in UPPERCASE) to all requirements
 - [ ] Add RFC 2119 "Terminology and Notation" section to Primary Document
-- [ ] Populate Section 10 revision history tables with historical decisions from 2025 IAC Meeting Log
+- [ ] Populate Section 10 revision history tables with historical decisions from [[2025 IAC Meeting Log]]
 
 **File & Workflow Standards**:
 - [ ] Define file naming conventions (format: YYYY-MM-DD_OCME-GF-v[X]_document-name_v[Y]_[status].pdf)
@@ -412,6 +422,16 @@ Wiki Structure:
   - How to Read the GF
   - Understanding Controlled Documents
 - [ ] Cross-link Wiki pages to repo documents and vice versa
+
+#### Vault Documentation Updates
+- [ ] Sync vault documents with GitHub or establish clear canonical source
+- [ ] Update [[2024 Review of OCME Governance Framework]]
+- [ ] Update [[Industry Advisory Council]] with membership criteria, terms
+- [ ] Update [[OCME GF TLDR]] for colony model
+- [ ] Update [[OCMEs Governance Framework Blog Post]]
+- [ ] Finalize [[Draft criteria and process for Curator Membership]]
+- [ ] Update [[OCME Executive Director Powers and Duties]]
+- [ ] Clarify [[community_membership_agreement]] scope
 
 #### Key Deliverables
 - Updated GitHub repository with v1.0
@@ -447,11 +467,11 @@ Wiki Structure:
 
 ## Timeline
 - **Phase 1**: 2025-11-07 to 2025-11-08 ✅ Complete
-- **Phase 2**: 2025-11-28 to TBD 🔄 In Progress
-- **Phase 3**: Not yet scheduled
+- **Phase 2**: 2025-11-28 to 2025-01-03 ✅ Complete
+- **Phase 3**: 2025-01-03 🔄 In Progress
 - **Phase 4**: Not yet scheduled
 - **Phase 5**: Not yet scheduled
-- **Target GF 1.0 Release**: December 2025 
+- **Target GF 1.0 Release**: December 2025 (per [[OCME Strategic Plan 2025]])
 
 ## Resources
 
@@ -459,21 +479,72 @@ Wiki Structure:
 **GitHub**: https://github.com/Open-Commercial-Media-Ecosystem/Governance
 - Current version: 0.3 (Dec 19, 2024)
 - Structure: Main_Document.md + Appendices A-F
-- Update process: GitHub issues → PRs → IAC vote → merge (per OCME GF Update SOP)
+- Update process: GitHub issues → PRs → IAC vote → merge (per [[OCME GF Update SOP]])
 - Status: No releases published yet (working toward 1.0)
+
+### Key Governance Documents
+**Core Framework**:
+- [[2024 Review of OCME Governance Framework]]
+- [[OCME GF Update SOP]]
+- [[OCME GF TLDR]]
+- [[Industry Advisory Council]]
+- [[OCME Executive Director Powers and Duties]]
+
+**Strategic**:
+- [[OCME TELOS]]
+- [[OCME Strategic Plan 2025]]
+
+**Colony Model**:
+- [[2025-11-03 Mariel Colony Onboarding]]
+- [[2025-11-06 Orbital Colonies Meeting]]
+- [[Ecosystem as Structure White Paper]]
+- [[ECOSYSTEM - OCME Functional Spec]]
+
+**Meeting Records**:
+- [[2025 IAC Meeting Log]] (Primary source for decisions)
+- [[2024 IAC Meeting Log]]
+
+**Membership**:
+- [[community_membership_agreement]]
+- [[Draft criteria and process for Curator Membership]]
+- [[OCME Content Creator License Agreement]]
+
+**Public Communications**:
+- [[OCMEs Governance Framework Blog Post]]
+- [[Openness and Transparency at the OCME]]
+
+### Stakeholders
+- **OCME Board**: [[Alan Katzman]], [[Tommy Beringer]], [[Darrell O'Donnell]]
+- **OCME IAC**: [[Tony Rose]], [[Laura Brugioni]], [[Papadu]], [[Braxton (Dez)]], [[Jaime Villagomez]]
+- **Executive Director**: [[Andy Woodruff]]
+- **Colony Leaders**: [[Mariel Meyers]] (Trust Source Media/News), [[Gato]] (Gaming), AIMVS Team (Music Video)
+- **OCME Members**: Current and future
 
 ## Notes & Decisions
 - Initial discovery triggered by need for governance clarity and scalability
 - Focus on creating sustainable, decentralized governance model that empowers colonies
+- **2025-11-10**: Content removal = termination interpretation clarified
+  - **Context**: Member (Krista) requested full content removal; question arose whether this required separate membership termination
+  - **Clarification**: Existing Content Creator License Agreement Section 11.1 & 11.3 already handle this scenario. Content removal request = termination; Section 11.3(a) automatically discontinues platform access/membership
+  - **Result**: No new policy or amendment needed; existing terms are sufficient
+  - **Source**: [[Krista - Content Termination Request]]
 - **2025-11-14**: Content Management Policy proposed as Universal Controlled Document (CD-002)
+  - **Context**: OCME/AIMVS correspondence asserted irrevocable archival licenses for existing curated collections, but these rights not formally documented in Governance Framework or Content Creator License Agreement
   - **Gap Identified**: Current GF (v0.3) and License Agreement do not address:
     - Content lifecycle states and management
+    - Irrevocable vs. revocable licenses
+    - What happens to curated collections when creators deactivate content
     - Registry permanence and DID retention policies
     - Post-termination archival rights
   - **Solution**: Created streamlined Content Management Policy (v2.0) establishing:
     - Simple two-state model (Active/Inactive) aligned with ContentDIDDocument schema
+    - Irrevocable archival licenses for content incorporated into collections before status change
+    - Registry permanence (Content DIDs never deleted, only status changes)
+    - Optional metadata removal for GDPR compliance when inactive
+    - Curator-friendly approach (existing playlists/shows always work)
   - **Status**: Draft v2.0 complete; proposed for Phase 3 integration as CD-002
   - **Priority**: CRITICAL - Formalizes legal position taken in recent correspondence
+  - **Location**: `03_Archives/OCME Edit Deactivate and Delete Content Policy.md`
 - **2025-11-17**: Governance formatting research completed; key architectural decisions validated
   - Research validated Phase 1 hierarchical structure decision
   - Key decisions made:
@@ -484,7 +555,7 @@ Wiki Structure:
     5. **GitHub version control > separate living versions** - Git provides full history, diff, and transparency
 
 ### Rejected Approaches (Document Rationale)
-- ❌ **YAML frontmatter / Machine Readable Governance duplication** - Creates sync problems, not how vLEI actually works, duplicates data between frontmatter and document body
+- ❌ **YAML frontmatter / MRG duplication** - Creates sync problems, not how vLEI actually works, duplicates data between frontmatter and document body
 - ❌ **Separate "living Google Docs"** - GitHub Issues/PRs/Discussions provide superior collaboration with full version history
 - ❌ **200+ term glossary** - Overkill for OCME's scale; 60-80 terms more appropriate for ecosystem of ecosystems model
 
@@ -492,5 +563,3 @@ Wiki Structure:
 - 🔍 What vLEI actually does for machine-readable governance (separate schema files + cryptographic binding via SAID)
 - 🔍 Whether OCME needs machine-readable parameters at all (do operational systems extract rules automatically, or do humans implement governance decisions in code?)
 - 🔍 If needed: Follow vLEI model with separate schema files, not embedded frontmatter
-
----
