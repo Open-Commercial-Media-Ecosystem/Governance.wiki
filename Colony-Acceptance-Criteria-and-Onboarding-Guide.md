@@ -58,7 +58,7 @@ Approval results in the colony being listed as a recognized Colony Extension.
 | Colony | Status | Characteristics |
 |--------|--------|-----------------|
 | **Music Video (AIMVS)** | Active | Established curator, established community, proven content pipeline |
-| **Gaming (Gato/Project Spark)** | In Development | Established business, established community (562 developers, 6,000+ games) |
+| **Gaming (Project Spark)** | In Development | Established business, established community (562 developers, 6,000+ games) |
 | **News (Trust Source Media)** | In Development | New company, new community, deep industry connections |
 
 These examples demonstrate that colonies can enter from different starting points - from established businesses with existing communities to new ventures with strong industry relationships.
