@@ -78,3 +78,7 @@ Approval results in the colony being listed as a recognized Colony Extension.
 | **News (Trust Source Media)** | In Development | New company, new community, deep industry connections |
 
 These examples demonstrate that colonies can enter from different starting points - from established businesses with existing communities to new ventures with strong industry relationships.
+
+# Colony Onboarding Guide
+
+*coming soon*
