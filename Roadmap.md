@@ -22,10 +22,6 @@ A comprehensive review and restructuring of OCME's governance framework to ensur
 - **Governed Documents** (Charter → Colony Extensions): Define POLICY - *what* can happen, *who* decides, *what* member rights exist
 - **Operational Documents** (SOPs, workflows): Define PROCEDURE - *how* to execute already-governed policies using current tools/systems
 
-**Documents**
-- [[OCME_Governance_Framework_v1.0_DRAFT]]
-- 
-
 ### Document Structure Decision
 
 **Decision**: Hierarchical document structure using ToIP Extensions mechanism
@@ -181,14 +177,14 @@ in Section 12 of its extension document.
 
 ### Phase 2: Content Definition
 **Status**: Complete ✅
-**Started**: [[2025-11-28]]
-**Completed**: [[2025-01-03]]
+**Started**: 2025-11-28
+**Completed**: 2025-01-03
 
 #### Objectives
 Define what content belongs in each governance layer and who controls it.
 
 #### Working Document
-**OCME Governance Framework v1.0 DRAFT**: [[OCME_Governance_Framework_v1.0_DRAFT]]
+**OCME Governance Framework v1.0 DRAFT**: 
 - Complete ToIP 13-section skeleton created
 - All Universal Controlled Documents mapped in Section 13.1
 - All 3 Colony Extensions registered in Section 13.2
@@ -233,7 +229,7 @@ Define what content belongs in each governance layer and who controls it.
 
 ### Phase 3: Document Creation & Templates
 **Status**: In Progress 🔄
-**Started**: [[2025-01-03]]
+**Started**: 2025-01-03
 
 #### Objectives
 Create the actual governance documents and templates based on Phase 2 definitions.
@@ -290,8 +286,8 @@ Create the actual governance documents and templates based on Phase 2 definition
     - Streamlined model: Active/Inactive toggle + optional privacy action
     - **Critical**: Formalizes rights asserted in recent OCME/AIMVS correspondence
     - **Status**: Draft v2.0 complete (2025-11-14)
-    - **Location**: [[OCME Content Management Policy]]
-- [[OCME Member Profile Management Policy]]
+    - **Location**: OCME Content Management Policy
+- OCME Member Profile Management Policy
 - Data Protection and Privacy Policy
 - Dispute Resolution Framework
 - Universal Legal Agreements Templates
