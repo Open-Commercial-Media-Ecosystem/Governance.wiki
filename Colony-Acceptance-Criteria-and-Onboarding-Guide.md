@@ -21,6 +21,15 @@ Bringing on a new colony requires commitment from three parties. These are guide
 | **Colony Seed** | Community building, content pipeline, willingness to accept Colony IAC governance |
 | **Nexartis** | Technical integration, registry support, tools |
 
+### OCME Commitment
+
+The OCME commits to:
+- Providing governance support and integration into the OCME Governance Framework
+- Treasury integration for revenue collection and distribution
+- Membership onboarding and registry access
+- Recognition of the colony in the Primary Document (Section 13.2) upon governance approval
+- Supporting the eventual establishment of a Colony IAC
+
 ### Colony Seed Commitment
 
 The colony seed (founding organization or individual) commits to:
@@ -31,6 +40,13 @@ The colony seed (founding organization or individual) commits to:
 
 Note: A Colony IAC does not need to exist at acceptance. The commitment is to accept its future establishment and governance authority.
 
+### Technology Provider (currently Nexartis)
+
+The technology provider commits to:
+- Technical integration of the colony into the existing ecosystem
+- Media registry support for the colony's content type
+- Tools and infrastructure appropriate for the media vertical
+- Ongoing technical support for colony operations
 ## Two Gates
 
 Colony acceptance involves two distinct approval gates:
