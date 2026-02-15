@@ -17,5 +17,6 @@
 **🏛️ [When and What to Govern](OCME-When-and-what-to-Govern)** - Understanding the document hierarchy and governance control.
 
 **🚀 [Colony Acceptance Criteria](Colony-Acceptance-Criteria-and-Onboarding-Guide)** - How the OCME should think through new colony adoption.
-**🔎 [Review and Amendment Process](Review-and-Amendment-Guidelines)** - How we review and amend the governance framework
+
+**🔎 [Review and Amendment Process](Review-and-Amendment-Guidelines)** - How we review and amend the governance framework.
 
